@@ -1,0 +1,1 @@
+[Linkedin](https://www.linkedin.com/in/yves-gonzales-056375b6)
